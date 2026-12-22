@@ -53,7 +53,7 @@ const KVD = {
   yayinTarihi(v, uzun) {
     const ms = KVD.yayinAni(v);
     if (!ms) return "";
-    const t = new Date(ms), dil = KVD.m("dil"), ay = { day: "numeric", month: "long" };
+    const t = new Date(ms), dil = KVD.m("dil") || undefined, ay = { day: "numeric", month: "long" };
     if (uzun) return t.toLocaleString(dil, { ...ay, year: "numeric", weekday: "long", hour: "2-digit", minute: "2-digit" });
     if (t.getFullYear() !== new Date().getFullYear()) ay.year = "numeric";
     return t.toLocaleDateString(dil, ay);

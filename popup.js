@@ -1,6 +1,6 @@
 // Eklenti penceresi: yayıncı kutuları, arama, tekli ve toplu silme.
 const $ = (s) => document.querySelector(s);
-const m = KVD.m, DIL = m("dil");
+const m = KVD.m, DIL = m("dil") || "en-US";
 document.documentElement.lang = DIL;
 document.title = m("ad");
 for (const e of document.querySelectorAll("[data-m]")) e.textContent = m(e.dataset.m);
@@ -59,7 +59,17 @@ function neZaman(ms) {
   return g === 1 ? m("dun") : m("gunOnce", g);
 }
 
+// Dosyalar yenilenip eklenti yenilenmediyse çeviriler okunamaz; ne yapılacağını söyle.
+function yenileUyarisi() {
+  const b = el("div", "bosliste");
+  b.append(el("b", "", "Eklenti güncellendi / Extension updated"),
+    "chrome://extensions sayfasında ↻ düğmesine bas. / Press ↻ on the chrome://extensions page.");
+  $("#sec").hidden = true;
+  $("#liste").replaceChildren(b);
+}
+
 async function yukle() {
+  if (!m("dil")) return yenileUyarisi();
   const veri = await chrome.storage.local.get(null);
   vodlar = []; resimler = {}; yayincilar = {};
   for (const [k, v] of Object.entries(veri)) {
