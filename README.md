@@ -23,6 +23,10 @@ English | [Türkçe](README.tr.md)
 - Removes VODs you have not watched for 30 days, so the list stays short.
 - Works in English and Turkish. It follows your browser language.
 
+<img src="docs/in-use-en.png" alt="A VOD resumed at 2:24:00 with a notice that offers to start over. Thumbnails on the right show progress bars." width="100%">
+
+*Opening a VOD again: it jumps to 2:24:00 and offers to start over. The green bars on the thumbnails show how far you got. The streamers and VODs in the pictures are made up, and the page is a simple mock-up, not Kick's design.*
+
 ## Türkçe
 
 Kick'te geçmiş yayınları (VOD) kaldığın yerden izlemeni sağlayan tarayıcı eklentisi. İzlerken dakikanı kaydeder, VOD'u tekrar açınca oradan devam eder. Eklenti Türkçedir. Kick'e ait değildir, resmî değildir.
@@ -69,6 +73,12 @@ Do not remove the extension to update it. Removing it deletes your saved positio
 ## Problems
 
 If Kick changes its site, something may stop working. [Open an issue](https://github.com/sifirbiryahya/kick-vod-resumer/issues) and say what you did, what happened, and which browser you use.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md). You may use, change and share the extension for free, for noncommercial purposes. Selling it or using it commercially is not allowed.
+
+The license covers this project's own code. It does not cover Kick's name or logo.
 
 ## Credits
 

@@ -23,6 +23,10 @@
 - 30 gün izlemediğin VOD'ları siler, liste şişmez.
 - Türkçe ve İngilizce çalışır. Dili tarayıcına göre seçer.
 
+<img src="docs/in-use-tr.png" alt="2:24:00'dan devam eden bir VOD ve baştan başlatma düğmesi olan bildirim. Sağdaki kapaklarda ilerleme çubukları var." width="100%">
+
+*VOD'u tekrar açınca 2:24:00'a gidiyor, istersen baştan başlatabiliyorsun. Kapaklardaki yeşil çubuklar ne kadar izlediğini gösteriyor. Görsellerdeki yayıncılar ve VOD'lar uydurmadır, sayfa da Kick'in tasarımı değil, basit bir örnektir.*
+
 ## Kurulum
 
 Eklenti Chrome Web Mağazası'nda yok, elle eklemen gerekiyor. Bir dakika kadar sürer.
@@ -63,6 +67,12 @@ Güncellemek için eklentiyi kaldırma. Kaldırırsan kayıtlı dakikaların sil
 ## Sorun olursa
 
 Kick sitesini değiştirirse bir şeyler bozulabilir. [Buradan bildir](https://github.com/sifirbiryahya/kick-vod-resumer/issues): ne yaptığını, ne olduğunu ve hangi tarayıcıyı kullandığını yaz.
+
+## Lisans
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md). Eklentiyi ücretsiz kullanabilir, değiştirebilir ve ticari olmayan amaçlarla paylaşabilirsin. Satmak ve ticari amaçla kullanmak yasaktır.
+
+Lisans bu projenin kendi kodunu kapsar. Kick'in adını ve logosunu kapsamaz.
 
 ## Teşekkür
 
