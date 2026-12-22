@@ -1,0 +1,125 @@
+{
+  "dil": {
+    "message": "en-US"
+  },
+  "ad": {
+    "message": "Kick VOD Resumer"
+  },
+  "aciklama": {
+    "message": "Resume Kick VODs where you left off, grouped by streamer. Unofficial, not affiliated with Kick."
+  },
+  "basliksiz": {
+    "message": "Untitled stream"
+  },
+  "gidemedim": {
+    "message": "Couldn't jump to where you left off ($1)"
+  },
+  "devamEdiyor": {
+    "message": "Resumed at $1"
+  },
+  "bastan": {
+    "message": "Start over"
+  },
+  "koptu": {
+    "message": "The extension was reloaded. This tab is no longer saving"
+  },
+  "sayfayiYenile": {
+    "message": "Refresh page"
+  },
+  "ara": {
+    "message": "Search streamer or title"
+  },
+  "azOnce": {
+    "message": "just now"
+  },
+  "dkOnce": {
+    "message": "$1 min ago"
+  },
+  "saatOnce": {
+    "message": "$1 h ago"
+  },
+  "dun": {
+    "message": "yesterday"
+  },
+  "gunOnce": {
+    "message": "$1 days ago"
+  },
+  "eslesmeYok": {
+    "message": "No matching VODs"
+  },
+  "kayitYok": {
+    "message": "No saved VODs yet"
+  },
+  "baskaKelime": {
+    "message": "Try another word."
+  },
+  "nasil": {
+    "message": "Open a past stream on Kick. After a few seconds of watching, it shows up here."
+  },
+  "vazgec": {
+    "message": "Cancel"
+  },
+  "sec": {
+    "message": "Select"
+  },
+  "sil": {
+    "message": "Delete"
+  },
+  "silSayi": {
+    "message": "Delete ($1)"
+  },
+  "secimiKaldir": {
+    "message": "Clear selection"
+  },
+  "tumunuSec": {
+    "message": "Select all"
+  },
+  "geriAl": {
+    "message": "Undo"
+  },
+  "devamEt": {
+    "message": "Resume: $1, $2, $3"
+  },
+  "kaldi": {
+    "message": "$1 left"
+  },
+  "hepsiniSec": {
+    "message": "$1: select all"
+  },
+  "vodTek": {
+    "message": "1 VOD, $1"
+  },
+  "vodCok": {
+    "message": "$1 VODs, $2"
+  },
+  "kutuSil": {
+    "message": "Delete all from $1"
+  },
+  "secBaslik": {
+    "message": "Select: $1"
+  },
+  "silBaslik": {
+    "message": "Delete: $1"
+  },
+  "bitti": {
+    "message": "Finished"
+  },
+  "bugunSilinecek": {
+    "message": "Will be removed today"
+  },
+  "gunSonra": {
+    "message": "Will be removed in $1 days"
+  },
+  "izledin": {
+    "message": "Watched $1"
+  },
+  "yayini": {
+    "message": "Streamed $1"
+  },
+  "silindi": {
+    "message": "VOD deleted"
+  },
+  "silindiCok": {
+    "message": "$1 VODs deleted"
+  }
+}

@@ -1,0 +1,7 @@
+*.zip
+*.crx
+*.pem
+.vscode/
+.claude/
+Thumbs.db
+.DS_Store

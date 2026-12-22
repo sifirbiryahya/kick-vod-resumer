@@ -1,0 +1,125 @@
+{
+  "dil": {
+    "message": "tr-TR"
+  },
+  "ad": {
+    "message": "Kick Kaldığım VOD'lar"
+  },
+  "aciklama": {
+    "message": "Kick'te izlediğin geçmiş yayınlarda kaldığın yeri hatırlar, yayıncıya göre gruplar. Resmî değildir, Kick'e ait değildir."
+  },
+  "basliksiz": {
+    "message": "Başlıksız yayın"
+  },
+  "gidemedim": {
+    "message": "Kaldığın yere gidemedim ($1)"
+  },
+  "devamEdiyor": {
+    "message": "Kaldığın yerden devam: $1"
+  },
+  "bastan": {
+    "message": "Baştan başlat"
+  },
+  "koptu": {
+    "message": "Eklenti yenilendi, bu sekme artık kaydetmiyor"
+  },
+  "sayfayiYenile": {
+    "message": "Sayfayı yenile"
+  },
+  "ara": {
+    "message": "Yayıncı veya başlık ara"
+  },
+  "azOnce": {
+    "message": "az önce"
+  },
+  "dkOnce": {
+    "message": "$1 dakika önce"
+  },
+  "saatOnce": {
+    "message": "$1 saat önce"
+  },
+  "dun": {
+    "message": "dün"
+  },
+  "gunOnce": {
+    "message": "$1 gün önce"
+  },
+  "eslesmeYok": {
+    "message": "Bununla eşleşen VOD yok"
+  },
+  "kayitYok": {
+    "message": "Henüz kayıtlı VOD yok"
+  },
+  "baskaKelime": {
+    "message": "Başka bir kelime dene."
+  },
+  "nasil": {
+    "message": "Kick'te bir geçmiş yayın aç, birkaç saniye izleyince burada görünür."
+  },
+  "vazgec": {
+    "message": "Vazgeç"
+  },
+  "sec": {
+    "message": "Seç"
+  },
+  "sil": {
+    "message": "Sil"
+  },
+  "silSayi": {
+    "message": "$1 VOD'u sil"
+  },
+  "secimiKaldir": {
+    "message": "Seçimi kaldır"
+  },
+  "tumunuSec": {
+    "message": "Tümünü seç"
+  },
+  "geriAl": {
+    "message": "Geri al"
+  },
+  "devamEt": {
+    "message": "Devam et: $1, $2, $3"
+  },
+  "kaldi": {
+    "message": "$1 kaldı"
+  },
+  "hepsiniSec": {
+    "message": "$1: hepsini seç"
+  },
+  "vodTek": {
+    "message": "1 VOD, $1"
+  },
+  "vodCok": {
+    "message": "$1 VOD, $2"
+  },
+  "kutuSil": {
+    "message": "$1 kutusunu sil"
+  },
+  "secBaslik": {
+    "message": "Seç: $1"
+  },
+  "silBaslik": {
+    "message": "Sil: $1"
+  },
+  "bitti": {
+    "message": "Bitti"
+  },
+  "bugunSilinecek": {
+    "message": "Bugün silinecek"
+  },
+  "gunSonra": {
+    "message": "$1 gün sonra silinecek"
+  },
+  "izledin": {
+    "message": "$1 izledin"
+  },
+  "yayini": {
+    "message": "$1 yayını"
+  },
+  "silindi": {
+    "message": "VOD silindi"
+  },
+  "silindiCok": {
+    "message": "$1 VOD silindi"
+  }
+}

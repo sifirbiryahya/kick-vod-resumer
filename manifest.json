@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_ad__",
+  "version": "1.3.0",
+  "default_locale": "en",
+  "description": "__MSG_aciklama__",
+  "permissions": ["storage", "unlimitedStorage", "alarms"],
+  "host_permissions": ["https://*.kick.com/*"],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": {
+    "default_title": "__MSG_ad__",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png" }
+  },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://kick.com/*", "https://www.kick.com/*"],
+      "js": ["ortak.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
